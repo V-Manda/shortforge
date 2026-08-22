@@ -1,0 +1,36 @@
+# Frontend dependencies and generated output
+node_modules/
+dist/
+*.tsbuildinfo
+vite.config.js
+vite.config.d.ts
+
+# Rust build output
+src-tauri/target/
+src-tauri/target-phase1/
+
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+settings.json
+*.db
+*.db-shm
+*.db-wal
+
+# Generated media and temporary files
+exports/
+*.tmp
+
+# Editor and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
